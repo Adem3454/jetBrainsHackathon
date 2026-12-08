@@ -39,3 +39,19 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+
+# GRID data (licensed, never commit)
+.local/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+out/
+public/data/*.json
+data/aggregates/*.json
+!data/aggregates/lol.json
+data/aggregates/*.json
+
+public/data/*.json

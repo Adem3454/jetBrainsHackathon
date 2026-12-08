@@ -7,7 +7,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "vitest run"
+    "test": "vitest run",
+    "probe:grid": "node scripts/probe-grid.mjs",
+    "build:aggregates": "node scripts/build-aggregates.mjs",
+    "check:data": "node scripts/check-data-license.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

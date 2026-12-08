@@ -1,0 +1,67 @@
+:root {
+  color-scheme: dark;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #e8edf5;
+  background: #101621;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input, select { font: inherit; }
+button, input, select { border: 1px solid #53647b; border-radius: 6px; }
+button { cursor: pointer; color: #fff; background: #305f91; padding: 0.65rem 1rem; }
+button:hover:not(:disabled) { background: #3974ae; }
+button:disabled { cursor: not-allowed; }
+:focus-visible { outline: 3px solid #ffdb70; outline-offset: 3px; }
+input, select { color: #eef3fb; background: #111b29; padding: 0.6rem; width: 100%; }
+label { display: grid; gap: 0.4rem; font-size: 0.9rem; }
+h1, h2, h3, h4, p { margin: 0; }
+h2 { font-size: 1.2rem; }
+.app-shell { max-width: 1280px; margin: auto; padding: 1.5rem; display: grid; gap: 1rem; }
+.page-header { display: grid; gap: 0.4rem; }
+.eyebrow { color: #a7b9d1; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.panel { background: #1b2635; border: 1px solid #35445a; border-radius: 9px; padding: 1.2rem; }
+.setup { display: grid; gap: 1.2rem; max-width: 720px; }
+.setup-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+.setup > button { justify-self: start; }
+.board-header, .champions-header, .confirm-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.board-header p { margin-top: 0.4rem; color: #b6c4d6; }
+.score { font-weight: bold; }
+.turn { margin-top: 1rem; color: #ffdb70; font-weight: bold; text-transform: capitalize; }
+.board-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.side { border-top: 3px solid; padding-top: 0.8rem; min-width: 0; }
+.side-blue { border-color: #54a7f0; }
+.side-red { border-color: #ef7777; }
+.side h4 { margin: 0.9rem 0 0.5rem; color: #b6c4d6; }
+.slots { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
+.slot { min-height: 46px; display: flex; align-items: center; gap: 0.6rem; background: #121b28; border: 1px solid #35445a; border-radius: 5px; padding: 0.25rem 0.5rem; overflow-wrap: anywhere; }
+.slot img, .champion img { border-radius: 4px; }
+.slot-current { border-color: #ffdb70; box-shadow: inset 0 0 0 1px #ffdb70; color: #ffdb70; }
+.draft-controls { display: flex; }
+.error { color: #ffaaaa; }
+.success-message { color: #b9efc8; }
+.complete { color: #b9efc8; font-weight: bold; }
+.champions { display: grid; gap: 1rem; }
+.champions-header label { min-width: min(100%, 260px); }
+.confirm-row { background: #121b28; border-radius: 5px; padding: 0.7rem; }
+.champion-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 0.6rem; }
+.champion { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 0.4rem; min-height: 120px; padding: 0.6rem 0.3rem; background: #26354a; overflow-wrap: anywhere; }
+.champion:disabled { opacity: 0.55; filter: grayscale(1); }
+.champion-selected { border-color: #ffdb70; box-shadow: inset 0 0 0 2px #ffdb70; }
+.champion small { font-size: 0.68rem; }
+.transfer-panel, .action-row { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.file-picker { display: flex; align-items: center; gap: 0.75rem; }
+.file-picker input { max-width: 280px; }
+.saved-session { display: grid; gap: 0.8rem; }
+.pool-status { display: grid; gap: 0.9rem; }
+.pool-status h3 { margin-bottom: 0.45rem; font-size: 0.95rem; }
+.pool-counts { display: flex; gap: 1rem; flex-wrap: wrap; }
+.pool-lock-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+.pool-champion-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.pool-champion-list li { display: flex; align-items: center; gap: 0.4rem; border-radius: 5px; background: #121b28; padding: 0.25rem 0.45rem; }
+.pool-warning { color: #ffdb70; border-left: 3px solid #ffdb70; padding-left: 0.7rem; }
+.muted { color: #b6c4d6; }
+@media (max-width: 540px) {
+  .app-shell { padding: 1rem; }
+  .board-columns { grid-template-columns: 1fr; }
+}
